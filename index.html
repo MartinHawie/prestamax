@@ -724,7 +724,7 @@ img{-webkit-user-drag:none;user-drag:none}
     <div class="row"><div><b>Guiones</b><span>Spot, versiones, piezas de expectativa y videoclip</span></div><div class="amt">S/ 1,200</div></div>
     <div class="row"><div><b>Casting</b><span>Don Max, clientes y vecinos del barrio</span></div><div class="amt">S/ 800</div></div>
     <div class="row"><div><b>Canción "Soy su amigo PRESTAMAX"</b><span>3 versiones: 1 minuto, 20 y 15 segundos. Incluye el pago de licencias para PRESTAMAX</span></div><div class="amt">S/ 1,500</div></div>
-    <div class="row"><div><b>Spot principal</b><span>1 minuto · un día de rodaje: dirección, equipo técnico, actores y locaciones</span></div><div class="amt">S/ 5,500</div></div>
+    <div class="row"><div><b>Spot principal</b><span>1 minuto · un día de rodaje: dirección, equipo técnico, actores y locaciones</span></div><div class="amt">S/ 6,000</div></div>
     <div class="row"><div><b>Versiones del spot</b><span>20 y 15 segundos · horizontal y vertical</span></div><div class="amt">S/ 2,000</div></div>
     <div class="row"><div><b>Piezas de expectativa</b><span>4 videos cortos "¿Apuro?"</span></div><div class="amt">S/ 1,000</div></div>
     <div class="row"><div><b>Fotografía</b><span>20 fotografías profesionales de campaña</span></div><div class="amt">S/ 1,000</div></div>
@@ -733,7 +733,7 @@ img{-webkit-user-drag:none;user-drag:none}
     <div class="row"><div><b>Formulario de solicitud digital</b><span>Diseño y funcionamiento: las solicitudes llegan directo al WhatsApp de PRESTAMAX. No incluye base de datos ni sistema interno</span></div><div class="amt">S/ 800</div></div>
     <div class="row"><div><b>Redes sociales desde cero</b><span>Creación y configuración de Facebook, Instagram, TikTok y YouTube: perfiles, imagen y datos</span></div><div class="amt">S/ 1,200</div></div>
     <div class="row"><div><b>Publicación de la campaña · 3 meses</b><span>Programación y publicación de las piezas ya producidas · S/ 600 al mes</span></div><div class="amt">S/ 1,800</div></div>
-    <div class="total"><b>Total proyecto inicial</b><span class="amt">S/ 26,300</span></div>
+    <div class="total"><b>Total proyecto inicial</b><span class="amt">S/ 26,800</span></div>
 
     <h6>Agregar al proyecto · opcional</h6>
     <label class="row chk"><div><b><input type="checkbox" id="tVid"><i class="bx"></i>Videoclip musical "Soy su amigo PRESTAMAX"</b><span>Solo baile, pensado para hacerse viral. Incluye coreógrafo y ensayos, bailarines, un día de rodaje y edición</span></div><div class="amt">S/ 6,000</div></label>
@@ -749,7 +749,7 @@ img{-webkit-user-drag:none;user-drag:none}
       <label class="rad"><input type="radio" name="mm" value="6"><i></i><span>6 meses</span><em>S/ 20,400</em></label>
     </div>
     <div class="sumbox">
-      <div class="crow"><span>Proyecto inicial</span><span>S/ 26,300</span></div>
+      <div class="crow"><span>Proyecto inicial</span><span>S/ 26,800</span></div>
       <div class="crow" id="vRow"><span>Videoclip musical</span><span>S/ 6,000</span></div>
       <div class="crow"><span>Mantenimiento elegido</span><span id="mAmt">S/ 0</span></div>
       <div class="crow"><span>Subtotal sin IGV</span><span id="sub">S/ 0</span></div>
@@ -857,7 +857,7 @@ document.getElementById('closeBudget').onclick=close;m.onclick=e=>{if(e.target==
 addEventListener('keydown',e=>{if(e.key==='Escape')close()})})();
 
 // Calculadora de presupuesto
-(()=>{const $=id=>document.getElementById(id),PROD=26300,MES=3400,VID=6000;
+(()=>{const $=id=>document.getElementById(id),PROD=26800,MES=3400,VID=6000;
 const f=x=>'S/ '+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
 function calc(){const m=+document.querySelector('input[name=mm]:checked').value,v=$('tVid').checked?VID:0,ma=m*MES,sub=PROD+v+ma,ig=$('tIgv').checked,igv=ig?sub*.18:0;
   $('vRow').style.display=v?'':'none';
